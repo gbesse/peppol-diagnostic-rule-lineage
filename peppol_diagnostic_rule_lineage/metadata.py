@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Distinguer une règle retirée d’un contrôle équivalent encore présent', 'en': 'Distinguish a retired rule from an equivalent check that remains', 'es': 'Distinguir una regla retirada de un control equivalente que sigue presente'}

@@ -1,0 +1,13 @@
+{
+  "previous_rules": [
+    "PEPPOL-EN16931-CL005",
+    "BR-CL-14",
+    "fixture-old"
+  ],
+  "current_rules": [
+    "BR-CL-14"
+  ],
+  "equivalent_controls": {
+    "PEPPOL-EN16931-CL005": "BR-CL-14"
+  }
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peppol-diagnostic-rule-lineage"
+version = "0.1.0a1"
+description = "FR: Distinguer une règle retirée d’un contrôle équivalent encore présent | EN: Distinguish a retired rule from an equivalent check that remains | ES: Distinguir una regla retirada de un control equivalente que sigue presente"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+peppol-diagnostic-rule-lineage = "peppol_diagnostic_rule_lineage.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["peppol_diagnostic_rule_lineage*"]
